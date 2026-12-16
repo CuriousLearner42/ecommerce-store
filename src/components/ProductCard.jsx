@@ -16,7 +16,7 @@ function ProductCard({ product, onAddToCart, onViewDetails }) {
 
                 <h3>{product.title}</h3>
 
-//I added a star I copied off of google for these because I didn't know if my win+v emoji tray star would work
+{/* I added a star I copied off of google for these because I didn't know if my win+v emoji tray star would work*/}
                 <p className="product-rating">
                     ★ {product.rating} / 5
                 </p>
